@@ -30,6 +30,7 @@ Ventures & Prod   → Founder @ asesme.com — driving product strategy, custome
 Banking & FinTech  → Corporate Cash Management System (CMS), Open API / Financial Standards
 Middleware & ESB   → IBM ACE (App Connect Enterprise), IBM MQ, Axway API Gateway
 Quality & Delivery → Agile / Scrum, CI/CD automated pipelines, SonarQube quality gates
+Self-Hosted RAG   → Indonesian local-LLM RAG (FastAPI, Qdrant, Redis, Ollama) · Hybrid retrieval, reranking & PII guardrails
 AI & Productivity  → AI-driven development, MCP (Model Context Protocol), Cursor, Claude Code
 Cost Optimization  → Cloud & DB FinOps, resource utilization efficiency, right-sizing
 Databases & Store  → PostgreSQL, IBM DB2, Redis, Firestore (indexing, query & schema tuning)
@@ -42,6 +43,7 @@ Enterprise Infra   → Red Hat OpenShift, Kubernetes, Docker, Podman, Linux
 ## 🚀 Featured Open Source & Platforms
 
 - **[hasanrom.com](https://www.hasanrom.com)** — Interactive technical portfolio of **Hasan Romadon**, featuring an enterprise banking middleware pipeline simulator, SaaS architecture case studies, and `llms.txt` machine-readable context.
+- **Self-Hosted Indonesian RAG System** — Fully local Indonesian RAG pipeline built with **FastAPI, Qdrant, Redis, and Ollama**, featuring hybrid retrieval (dense + sparse), reranking, out-of-scope confidence gate, per-document abbreviation detection, PII guardrails, and backup/ops automation.
 - **[openapi-mcp-gateway](https://github.com/Hasanromadon/openapi-mcp-gateway)** — Enterprise OpenAPI v3 & Swagger to Model Context Protocol (MCP) Gateway. Converts REST APIs into AI Agent Tools with automated BI-SNAP (Open Banking) HMAC-SHA512 security, FinOps token trimming, and Glama Inspector support.
 
 <br/>
