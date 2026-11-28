@@ -43,7 +43,7 @@ Enterprise Infra   → Red Hat OpenShift, Kubernetes, Docker, Podman, Linux
 ## 🚀 Featured Open Source & Platforms
 
 - **[hasanrom.com](https://www.hasanrom.com)** — Interactive technical portfolio of **Hasan Romadon**, featuring an enterprise banking middleware pipeline simulator, SaaS architecture case studies, and `llms.txt` machine-readable context.
-- **Self-Hosted Indonesian RAG System** — Fully local Indonesian RAG pipeline built with **FastAPI, Qdrant, Redis, and Ollama**, featuring hybrid retrieval (dense + sparse), reranking, out-of-scope confidence gate, per-document abbreviation detection, PII guardrails, and backup/ops automation.
+- **[local-rag-id](https://github.com/Hasanromadon/local-rag-id)** — Open-source self-hosted RAG system for Bahasa Indonesia built with **FastAPI, Qdrant, Redis, and Ollama**, featuring hybrid search (dense + sparse) & reranking, multi-tenant isolation, semantic caching, PDF/DOCX/XLSX document support, confidence gate, and PII guardrails.
 - **[openapi-mcp-gateway](https://github.com/Hasanromadon/openapi-mcp-gateway)** — Enterprise OpenAPI v3 & Swagger to Model Context Protocol (MCP) Gateway. Converts REST APIs into AI Agent Tools with automated BI-SNAP (Open Banking) HMAC-SHA512 security, FinOps token trimming, and Glama Inspector support.
 
 <br/>
